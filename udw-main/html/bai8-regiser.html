@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<title>BT08 - Register</title>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:"Times New Roman", serif;
+    background:#ffffff;
+}
+
+.container{
+    width:900px;
+    margin:20px auto;
+    border:1px solid #c0c0c0;
+    background:#fff;
+}
+
+.header{
+    text-align:center;
+    padding:15px;
+}
+
+.header h2{
+    font-size:28px;
+    margin-bottom:10px;
+}
+
+.header p{
+    line-height:25px;
+}
+
+.menu{
+    border-top:2px solid blue;
+    text-align:center;
+    padding:10px;
+}
+
+.menu a{
+    color:blue;
+    text-decoration:none;
+    margin:0 8px;
+    font-size:17px;
+}
+
+.menu a:hover{
+    text-decoration:underline;
+}
+
+.title{
+    text-align:center;
+    font-size:30px;
+    font-weight:bold;
+    margin:20px;
+}
+
+table{
+    width:500px;
+    margin:0 auto 30px;
+    border-collapse:collapse;
+    background:#ffff33;
+}
+
+table td{
+    border:1px solid #777;
+    padding:4px;
+}
+
+table td:first-child{
+    width:48%;
+}
+
+input[type=text],
+input[type=password],
+input[type=email],
+input[type=date],
+select{
+    width:98%;
+    height:28px;
+    padding-left:5px;
+}
+
+textarea{
+    width:98%;
+    height:90px;
+    resize:none;
+    padding:5px;
+}
+
+.btn{
+    text-align:center;
+}
+
+.btn input{
+    width:90px;
+    height:35px;
+    font-size:17px;
+    font-weight:bold;
+    color:white;
+    border:none;
+    border-radius:4px;
+    cursor:pointer;
+}
+
+.submit{
+    background:linear-gradient(#5b9cff,#1f59d8);
+}
+
+.reset{
+    background:linear-gradient(#5b9cff,#1f59d8);
+}
+
+.submit:hover,
+.reset:hover{
+    background:linear-gradient(#79b2ff,#2a68f0);
+}
+</style>
+
+</head>
+<body>
+
+<div class="container">
+
+<div class="header">
+
+<h2>BÀI KIỂM TRA CHƯƠNG 2</h2>
+
+<p>
+<b>Môn học:</b> Mạng máy tính <br>
+<b>Mã số sinh viên:</b> 12355 <br>
+<b>Họ và tên:</b> Nguyễn Văn A
+</p>
+
+</div>
+
+<div class="menu">
+<a href="bai8-index.html">Trang chủ</a>
+<a href="bai8-content.html">Nội dung môn học</a>
+<a href="bai8-regiser.html">Đăng ký</a>
+</div>
+
+<div class="title">
+ĐĂNG KÝ THAM GIA DIỄN ĐÀN
+</div>
+
+<form>
+
+<table>
+
+<tr>
+<td>Tên đăng nhập:</td>
+<td>
+<input type="text"
+placeholder="Nhập tên đăng nhập"
+required>
+</td>
+</tr>
+
+<tr>
+<td>Mật khẩu:</td>
+<td>
+<input type="password" required>
+</td>
+</tr>
+
+<tr>
+<td>Giới tính</td>
+<td>
+<input type="radio" name="gt" checked> Nam
+<input type="radio" name="gt"> Nữ
+</td>
+</tr>
+
+<tr>
+<td>Ngày sinh:</td>
+<td>
+<input type="date">
+</td>
+</tr>
+
+<tr>
+<td>Email:</td>
+<td>
+<input
+type="email"
+placeholder="Nhập Email"
+required>
+</td>
+</tr>
+
+<tr>
+<td>Ngôn ngữ lập trình yêu thích nhất</td>
+<td>
+
+<select required>
+<option value="">--Chọn--</option>
+<option>C++</option>
+<option>C#</option>
+<option>PHP</option>
+<option>Java</option>
+<option>Python</option>
+</select>
+
+</td>
+</tr>
+
+<tr>
+<td>Quy định khi tham gia diễn đàn</td>
+
+<td>
+<textarea readonly>Bài viết phải nghiêm túc, không chứa quảng cáo, không có nội dung phản cảm.</textarea>
+</td>
+
+</tr>
+
+<tr>
+
+<td></td>
+
+<td class="btn">
+
+<input
+type="submit"
+value="Đăng ký"
+class="submit">
+
+<input
+type="reset"
+value="Hủy"
+class="reset">
+
+</td>
+
+</tr>
+
+</table>
+
+</form>
+
+</div>
+
+</body>
+</html>
